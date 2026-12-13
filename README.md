@@ -6,7 +6,7 @@
 
 <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1200&color=00FF9D&center=true&vCenter=true&width=600&lines=Cyber+Security+Enthusiast;Penetration+Testing+%7C+Python+Automation;I+break+things+safely%2C+then+fix+them" alt="Cyber Security Enthusiast" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1200&color=00FF9D&center=true&vCenter=true&width=680&lines=Cyber+Security+Enthusiast;Penetration+Testing;Python+Automation" alt="Cyber Security Enthusiast" />
 
 **I find weak spots in systems before attackers do.**
 
@@ -45,23 +45,13 @@ uday@kali:~$ status
 
 ### 🔐 Security & Pentesting
 
-<img src="https://img.shields.io/badge/Nmap-Network_Scanning-00ff9d?style=flat-square&labelColor=0d1117" alt="Nmap" />
-<img src="https://img.shields.io/badge/Nikto-Web_Server_Scanning-00ff9d?style=flat-square&labelColor=0d1117" alt="Nikto" />
-<img src="https://img.shields.io/badge/SQLMap-SQL_Injection-00ff9d?style=flat-square&labelColor=0d1117" alt="SQLMap" />
-<img src="https://img.shields.io/badge/XSStrike-XSS_Testing-00ff9d?style=flat-square&labelColor=0d1117" alt="XSStrike" />
-<img src="https://img.shields.io/badge/Metasploit-Exploitation-00ff9d?style=flat-square&labelColor=0d1117" alt="Metasploit" />
-<img src="https://img.shields.io/badge/Recon-Port_%26_Service_Enumeration-00ff9d?style=flat-square&labelColor=0d1117" alt="Recon" />
-<img src="https://img.shields.io/badge/Reporting-JSON_%7C_HTML_%7C_PDF-00ff9d?style=flat-square&labelColor=0d1117" alt="Reporting" />
+<p><img src="https://img.shields.io/badge/Nmap-Network_Scanning-00ff9d?style=flat-square&labelColor=0d1117" alt="Nmap" /> <img src="https://img.shields.io/badge/Nikto-Web_Server_Scanning-00ff9d?style=flat-square&labelColor=0d1117" alt="Nikto" /> <img src="https://img.shields.io/badge/SQLMap-SQL_Injection-00ff9d?style=flat-square&labelColor=0d1117" alt="SQLMap" /> <img src="https://img.shields.io/badge/XSStrike-XSS_Testing-00ff9d?style=flat-square&labelColor=0d1117" alt="XSStrike" /></p>
+
+<p><img src="https://img.shields.io/badge/Metasploit-Exploitation-00ff9d?style=flat-square&labelColor=0d1117" alt="Metasploit" /> <img src="https://img.shields.io/badge/Recon-Port_%26_Service_Enumeration-00ff9d?style=flat-square&labelColor=0d1117" alt="Recon" /> <img src="https://img.shields.io/badge/Reporting-JSON_%7C_HTML_%7C_PDF-00ff9d?style=flat-square&labelColor=0d1117" alt="Reporting" /></p>
 
 ### 💻 Code & Systems
 
-<img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python" />
-<img src="https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black" alt="Linux" />
-<img src="https://img.shields.io/badge/Bash-4EAA25?style=flat-square&logo=gnubash&logoColor=white" alt="Bash" />
-<img src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white" alt="Git" />
-<img src="https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white" alt="GitHub" />
-<img src="https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white" alt="HTML5" />
-<img src="https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white" alt="CSS3" />
+<p><img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python" /> <img src="https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black" alt="Linux" /> <img src="https://img.shields.io/badge/Bash-4EAA25?style=flat-square&logo=gnubash&logoColor=white" alt="Bash" /> <img src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white" alt="Git" /> <img src="https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white" alt="GitHub" /> <img src="https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white" alt="HTML5" /> <img src="https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white" alt="CSS3" /></p>
 
 ---
 
@@ -80,7 +70,7 @@ One command-line framework that joins the full testing chain: **recon → scan �
 
 **Why it matters:** testers repeat the same steps on every target. ZeroTrace automates them, so a full assessment takes minutes instead of hours.
 
-<a href="https://github.com/UdaykiranDoredla/PenetrationTestingFramework"><img src="https://img.shields.io/badge/View_ZeroTrace-→-00ff9d?style=for-the-badge&labelColor=0d1117" alt="View ZeroTrace" /></a>
+<a href="https://github.com/UdaykiranDoredla/PenetrationTestingFramework"><img src="https://img.shields.io/badge/View_ZeroTrace-Repo-00ff9d?style=for-the-badge&labelColor=0d1117" alt="View ZeroTrace" /></a>
 
 ---
 

@@ -6,7 +6,7 @@
 
 <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1200&color=00FF9D&center=true&vCenter=true&width=680&lines=Cyber+Security+Enthusiast;Penetration+Testing;Python+Automation" alt="Cyber Security Enthusiast" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1200&color=00FF9D&background=0D1117&center=true&vCenter=true&width=680&height=60&lines=Cyber+Security+Enthusiast;Penetration+Testing;Python+Automation" alt="Cyber Security Enthusiast" />
 
 **I find weak spots in systems before attackers do.**
 
@@ -114,7 +114,5 @@ One command-line framework that joins the full testing chain: **recon â†’ scan â
 **Open to collaboration on security tools and Python projects.**
 
 <a href="https://www.linkedin.com/in/doredla-uday-kiran-9987b3272"><img src="https://img.shields.io/badge/Let's_Connect-00ff9d?style=for-the-badge&logo=linkedin&logoColor=0d1117&labelColor=0d1117" alt="Connect on LinkedIn" /></a>
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,100:00ff9d&height=100&section=footer" alt="" width="100%" />
 
 </div>

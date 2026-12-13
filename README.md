@@ -6,7 +6,7 @@
 
 <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1200&color=00FF9D&background=0D1117&center=true&vCenter=true&width=680&height=60&lines=Cyber+Security+Enthusiast;Penetration+Testing;Python+Automation" alt="Cyber Security Enthusiast" />
+<h3>🛡️ Cyber Security Enthusiast</h3>
 
 **I find weak spots in systems before attackers do.**
 
